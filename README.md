@@ -5,6 +5,8 @@
 
 Root-cause evaluation for AI agents.
 
+![Lydian: which step broke your AI agent?](site/og.png)
+
 When an agent gives a wrong answer, most eval tools tell you *that* it was wrong. Lydian reads the agent's trace and tells you *which step* caused it: the intent classifier, the retriever, the reasoning step, or the final response. You get the node to fix, a one-line reason, and a suggested fix.
 
 ```
